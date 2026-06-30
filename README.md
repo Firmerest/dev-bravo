@@ -3,6 +3,7 @@
 
 ## Authorship
 - Game by Firmy on Github ([link](https://github.com/Firmerest)), 6/28/2026, version 1.0
+- NO Artifical Intellligence used, purely human stupidity!
 
 ## User Story
 - **as a** bored white-collar worker
