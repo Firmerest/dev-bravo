@@ -1,0 +1,38 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+#gameManagement
+{
+    background-color: gray;
+}
+
+#winGame
+{
+    background-color:green;
+}
+
+label
+{
+    font-weight:500;
+    color: white;
+}
+
+canvas
+{
+    border:4px solid black;
+}
+
+#leaderboard
+{
+    color:white;
+    background-color: darkblue; 
+    align-items:justify;
+    width: 480px;
+}
+
+#footer
+{
+    width: 100%;
+    background-color: black;
+    color: white;
+    font-size:large;
+}

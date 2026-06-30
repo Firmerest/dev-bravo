@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head> <!-- This is the head we use on practically every file, only modifying the title of the tab in each-->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link  rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+
+  <link  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <title>Placeholder</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary border-bottom border-dark-subtle">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+            Maze Wanderer
+            <i class="bi bi-map me-1"></i>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/game.html">Dragging Concept Game</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Full Game</a>
+                </li>
+                <!-- <li class="nav-item">
+                    <a class="nav-link" href="pages/game.html"></a> 
+                </li> -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid pb-5">
+        <div id="gameManagement" class="row">
+            <div class="col-md-10 offset-md-1">
+                <button id="startBtn">Start</button>
+                <button id="resetBtn">Reset</button>
+                <input class="float-end" id="playerName">
+                <label id="nameLabel" class="float-end" for="playerName">Enter your name:</label> <!-- I actually failed to do anything with this name entry aside from put it on the side of the screen I want..-->
+            </div>
+        </div>
+    </div>
+
+    <!-- The following div serves as a container for the controls, as provided by W3Schools' example of a game using a canvas-->
+    <div id="controls" style="text-align:center;width:480px;">
+        <button onclick="moveup()">UP</button><br><br>
+        <button onclick="moveleft()">LEFT</button>
+        <button onclick="moveright()">RIGHT</button><br><br>
+        <button onclick="movedown()">DOWN</button>
+    </div>
+    <div id="currentScore"></div> <!-- This actually works quite fine on providing the player their current score, should style it though. -->
+    
+
+    <!-- At the time I'm writing this, I am struggling to get the JS for the game itself to work, implementing an array to work as a leaderboard would be easy if I had the proper foundation in my JS. Will have to refactor the entire thing to account for it though, I fear. Cheers!-->
+    <div id="leaderboard" class="container float-start mt-3">
+        <div class="row">
+            <div class="col">1st Place:</div>
+        </div>
+        <div class="row">
+            <div class="col">2nd Place:</div>
+        </div>
+        <div class="row">
+            <div class="col">3rd Place:</div>
+        </div>
+        <div class="row">
+            <div class="col">4th Place:</div>
+        </div>
+        <div class="row">
+            <div class="col">5th Place:</div>
+        </div>
+    </div>
+    
+    <div id="footer" class="row mt">
+        <div class="col"><a href="https://github.com/Firmerest"><i class="bi bi-github">My Github Profile</i></a></div>
+        <div class="col"><a href="https://github.com/Firmerest/dev-bravo"><i class="bi bi-github">Project Repo</i></a></div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

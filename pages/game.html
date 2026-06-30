@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head> <!-- This is the head we use on practically every file, only modifying the title of the tab in each-->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link  rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+
+  <link  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/styles.css">
+
+  <title>Drag and Drop Concept</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary border-bottom border-dark-subtle">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">
+           <!-- 'Maze Wanderer' was the title I was going with since I was going to use concept 1 in the github issues page; however, I realized that putting physics on droppables requires third-party APIs I'd rather not bother with at the moment
+            
+           As for the new title, we're gonna go with 'PLACEHOLDER'-->
+            <i class="bi bi-phone me-1"></i>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="concept.html">Concept</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="../index.html">Full Game</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="game.html">Prototype Game</a>
+                </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid pb-5">
+        <div id="controlsRow" class="row">
+            <div class="col-md-10 offset-md-1">
+                <input class="float-end" id="playerName">
+                <label id="nameLabel" for="playerName">Enter your name:</label>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="row flex-grow-1">
+      <div class="col-md-10 offset-md mx-auto">
+        <div id="gameBoard" class="border rounded" style="width:500px; height:500px"> 
+            <!-- I hard-coded the dimensions, percentage-based height and widths wouldn't properly apply -->
+          
+            <div id="player" class="ui-widget-content" style="height:50px; width:50px">⚫</div>
+            <div id="winGame" class="ui-widget-content" style="width:50px; height:50px; text-align:center; margin-left:auto; margin-top:300px"><p>Win Zone</p></div>
+        </div>
+
+      </div>
+
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
