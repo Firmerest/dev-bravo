@@ -18,7 +18,7 @@ This app was entirely programmed by me with assistance from w3schools' resources
 ### Wireframe ([link](https://github.com/Firmerest/dev-bravo/wiki/Wireframe))
 ### Initial Concepts ([link](https://github.com/Firmerest/dev-bravo/issues/1))
 ### A `tree` of directory structure
-C:.
+```C:.
 │   index.html
 │   README.md
 │   
@@ -32,6 +32,7 @@ C:.
 └───pages
         concept.html
         game.html
+```
 
 ### A list of tools
     - vsCode (liveServer)
