@@ -1,5 +1,5 @@
-# Run Away
-> A simple game where you avoid your foe!
+# Maze Wanderer
+> A simple game with simple mazes!
 
 ## Authorship
 - Game by Firmy on Github ([link](https://github.com/Firmerest)), 6/28/2026, version 1.0
